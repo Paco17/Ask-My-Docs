@@ -1,4 +1,5 @@
-# Dataclasses
+""" Using dataclasses to do the model strcuture of the project """
+
 from dataclasses import dataclass, field
 from datetime import datetime, UTC
 
